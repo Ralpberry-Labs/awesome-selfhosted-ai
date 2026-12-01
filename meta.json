@@ -1,0 +1,20 @@
+{
+  "description": "Awesome Selfhosted AI: self-hostable AI software for your own server or laptop: ChatGPT-style chat UIs, local LLM servers, image generation, speech, RAG, agents, coding assistants, AI search and vector databases, with licenses and hardware guide.",
+  "topics": [
+    "awesome-selfhosted-ai",
+    "self-hosted",
+    "selfhosted",
+    "local-llm",
+    "homelab",
+    "ollama",
+    "open-webui",
+    "llm",
+    "rag",
+    "privacy",
+    "awesome-list",
+    "generative-ai",
+    "stable-diffusion",
+    "speech-to-text"
+  ],
+  "pages": true
+}

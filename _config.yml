@@ -1,0 +1,6 @@
+title: "Awesome Selfhosted AI: Run ChatGPT-Style Chat, LLMs, Image Generation, Speech and RAG on Your Own Hardware"
+description: "Awesome Selfhosted AI: self-hostable AI software for your own server or laptop: ChatGPT-style chat UIs, local LLM servers, image generation, speech, RAG, agents, coding assistants, AI search and vector databases, with licenses and hardware guide."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
