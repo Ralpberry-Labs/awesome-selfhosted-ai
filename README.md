@@ -227,6 +227,7 @@ Builders compared:
 | [Cline](https://github.com/cline/cline) | Autonomous coding agent in VS Code with your choice of model, including local ones | Apache-2.0 |
 | [Tabby](https://github.com/TabbyML/tabby) | Self-hosted code completion server for teams | Apache-2.0 (open core) |
 | [Aider](https://github.com/Aider-AI/aider) | AI pair programming in the terminal with Git integration | Apache-2.0 |
+| [ProPR](https://github.com/integry/propr) | Runs coding agents in parallel with separate Docker containers and Git worktrees per task and turns labeled GitHub issues into reviewable pull requests | Apache-2.0 |
 
 ## AI search engines
 
