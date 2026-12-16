@@ -92,6 +92,7 @@ Web UIs that give you a ChatGPT-style experience on top of local or hosted model
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one chat, document RAG and agents; desktop or Docker | MIT |
 | [text-generation-webui](https://github.com/oobabooga/textgen) | Power-user web UI for local models with many backends and extensions | AGPL-3.0 |
 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character and roleplay chat front end for local and hosted models | AGPL-3.0 |
+| [next-vibe](https://github.com/techfreaque/next-vibe) | Self-hostable chat with uncensored model options, multiple providers and MCP tools | MIT + GPL-3.0-only (framework core) |
 
 Chat UIs compared:
 
