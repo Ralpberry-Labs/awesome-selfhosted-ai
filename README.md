@@ -143,6 +143,7 @@ Model servers compared:
 | --- | --- | --- |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Proxy with one OpenAI-format API for 100+ providers and local servers; keys, budgets, rate limits, fallbacks | MIT (open core) |
 | [Portkey Gateway](https://github.com/Portkey-AI/gateway) | Fast AI gateway with routing, retries, caching and guardrails | MIT |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing | MIT |
 
 ## Image generation
 
