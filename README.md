@@ -120,6 +120,7 @@ Chat UIs compared:
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | Efficient inference in C/C++ on CPU, Apple silicon, CUDA, ROCm and Vulkan; includes `llama-server` | MIT |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput GPU serving with PagedAttention and an OpenAI-compatible server | Apache-2.0 |
 | [SGLang](https://github.com/sgl-project/sglang) | Fast GPU serving for LLMs and vision-language models | Apache-2.0 |
+| [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) | Adds DFlash2 accepted-prefix state replay to self-hosted SGLang on compatible NVIDIA GPUs and hybrid models | Apache-2.0 |
 | [LocalAI](https://github.com/mudler/LocalAI) | Drop-in OpenAI-compatible API for text, images, audio and embeddings on consumer hardware | MIT |
 | [Xinference](https://github.com/xorbitsai/inference) | Serve LLMs, embedding, image and audio models with one API, single node or cluster | Apache-2.0 |
 | [GPUStack](https://github.com/gpustack/gpustack) | Manage a GPU cluster and deploy models across machines | Apache-2.0 |
